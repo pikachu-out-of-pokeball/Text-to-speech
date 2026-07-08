@@ -38,4 +38,4 @@ No training step needed — this app calls Google's TTS service directly, no mod
 
 ## 📦 Live App
 
-🔗 **Live App:** [Add your Streamlit link here after deploying]
+🔗 **Live App:** [Click here to open](https://text-to-speech-zrmmif2j9d53mtb4wvr3yk.streamlit.app/)
